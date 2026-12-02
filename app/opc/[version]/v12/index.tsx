@@ -1,8 +1,8 @@
 ﻿"use client";
 
-import React, { useMemo } from "react";
+import React from "react";
 import { useState, useEffect } from "react";
-import { useParams, useSearchParams } from "next/navigation";
+import { useParams } from "next/navigation";
 import { type LeadCaptureSubmitData } from "@/app/components/form/lead-capture-form";
 import { LEAD_TRACK_CONFIG } from "./config/lead-track-config";
 import {
@@ -20,11 +20,10 @@ import type {
 } from "@/app/modules/lead-capture/lead-capture.model";
 import ContainerTeste from "./container";
 import { Headline } from "./headline";
-import { resolveQuestTesteWhatsappUrl } from "./config/quest-config";
+import { saveLeadContact } from "@/lib/lead-contact-storage";
 
 export default function Formv12() {
   const params = useParams();
-  const searchParams = useSearchParams();
   const [titleRedLine, setTitleRedLine] = useState<React.ReactNode | null>(
     null
   );
@@ -33,22 +32,10 @@ export default function Formv12() {
     undefined
   );
   const [submitError, setSubmitError] = useState<string | null>(null);
-  const [formFields, setFormFields] = useState<Record<string, string> | null>(
-    null
-  );
 
   const { launch, season, tag_id } = LEAD_TRACK_CONFIG;
 
   const mutationCreate = useCreateLeadCapture();
-
-  const whatsappUrl = useMemo(() => {
-    const temperatureParam = params.temperature;
-    
-    if (typeof temperatureParam !== 'string') {
-      return '';
-    }
-    return resolveQuestTesteWhatsappUrl(temperatureParam);
-  }, [params.temperature]);
 
   useEffect(() => {
     if (params && params.temperature) {
@@ -117,7 +104,23 @@ export default function Formv12() {
         throw new Error("requestId nao retornado na resposta.");
       }
 
-      window.location.href = whatsappUrl;
+      if (!saveLeadContact(requestId, {
+        email: data.email,
+        phone: data.normalizedPhone,
+      })) {
+        setSubmitError(
+          "Nao foi possivel guardar seus dados neste navegador. Habilite o armazenamento para continuar."
+        );
+        return;
+      }
+
+      const quizParams = new URLSearchParams({
+        version: "v12",
+        temperature: temperatura || "f",
+        requestId,
+      });
+
+      window.location.href = `/quiz-new/?${quizParams.toString()}`;
     } catch (error) {
       console.error("Erro ao enviar cadastro:", error);
       setSubmitError("Nao foi possivel enviar seu cadastro agora.");
