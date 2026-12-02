@@ -1,5 +1,5 @@
 /**
- * Checkout do ingresso O Ponto Cego (R$ 19,90).
+ * Checkout do ingresso O Ponto Cego (R$ 27).
  * Mesmo link usado na página WordPress OPC | OD | V7 | HIP4.
  * Os parâmetros da URL atual (utm_*, src, sck etc.) são repassados para o checkout.
  */

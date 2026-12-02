@@ -269,7 +269,7 @@ export function CtaButton({
 
 export function PriceLine({
 	tone = "dark",
-	discountNote = "(95% de desconto)",
+	discountNote = "(90% de desconto)",
 	className,
 }: {
 	tone?: "dark" | "paper";
@@ -294,7 +294,7 @@ export function PriceLine({
 					"text-[30px] font-bold leading-none text-[#C0964B] md:text-[34px]"
 				)}
 			>
-				R$ 19,90
+				R$ 27,00
 			</strong>
 			{discountNote && (
 				<span className="text-[14px] font-semibold md:text-[15px]">
@@ -590,7 +590,7 @@ export function OfferCard({
 	checkoutUrl,
 	eyebrow,
 	items,
-	ctaLabel = "Quero meu ingresso com 95% de desconto",
+	ctaLabel = "Quero meu ingresso com 90% de desconto",
 	children,
 	className,
 }: {
@@ -621,7 +621,7 @@ export function OfferCard({
 					"m-0 text-[64px] font-bold leading-none text-[#C0964B] md:text-[76px]"
 				)}
 			>
-				R$ 19,90
+				R$ 27,00
 			</p>
 			<div className="mt-[28px] border-t border-[#C0964B]/30 pt-[24px]">
 				<OfferItems items={items} />
