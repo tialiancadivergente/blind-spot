@@ -3,8 +3,8 @@ export const TEMPERATURE_TAG_MAP: Record<string, number> = {
   'm': 121403,
   'f': 121403,
   't': 121403,
-  'o': 121394,
-  'org': 121394
+  'o': 121428,
+  'org': 121428
 };
 
 /**

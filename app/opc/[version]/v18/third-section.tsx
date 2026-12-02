@@ -115,7 +115,7 @@ export default function ThirdSection() {
 					text-[#3D2C0C]
 					xl:min-h-[calc(var(--third-unit)*793)]
 					xl:px-0
-					xl:pb-[calc(var(--third-unit)*42)]
+					xl:pb-[calc(var(--third-unit)*60)]
 					xl:pt-[calc(var(--third-unit)*52)]
 				"
 			>
@@ -140,7 +140,7 @@ export default function ThirdSection() {
 						<span className="italic">Diagnóstico</span> Guiada:
 					</h2>
 
-					<div className="relative mt-8 xl:mt-[calc(var(--third-unit)*55)]">
+					<div className="relative mt-8 xl:mt-[calc(var(--third-unit)*40)]">
 						<ol
 							className="
 								relative
@@ -157,7 +157,7 @@ export default function ThirdSection() {
 								before:bg-[#C9AB77]
 								xl:grid-cols-2
 								xl:gap-x-[calc(var(--third-unit)*95)]
-								xl:gap-y-[calc(var(--third-unit)*40)]
+								xl:gap-y-[calc(var(--third-unit)*22)]
 								xl:before:hidden
 							"
 						>
@@ -172,7 +172,7 @@ export default function ThirdSection() {
 										gap-3
 										xl:flex
 										xl:flex-col
-										xl:gap-[calc(var(--third-unit)*12)]
+										xl:gap-[calc(var(--third-unit)*7)]
 										${step.position}
 									`}
 								>
@@ -198,7 +198,7 @@ export default function ThirdSection() {
 											xl:rounded-none
 											xl:border-none
 											xl:bg-transparent
-											xl:text-[length:calc(var(--third-unit)*26)]
+											xl:text-[length:calc(var(--third-unit)*24)]
 											xl:font-normal
 										"
 									>
@@ -227,7 +227,7 @@ export default function ThirdSection() {
 												font-bold
 												uppercase
 												leading-[1.12]
-												xl:text-[length:calc(var(--third-unit)*25)]
+												xl:text-[length:calc(var(--third-unit)*24)]
 											"
 										>
 											{step.title}
@@ -240,9 +240,9 @@ export default function ThirdSection() {
 												text-[15px]
 												font-normal
 												leading-[1.35]
-												xl:mt-[calc(var(--third-unit)*12)]
-												xl:text-[length:calc(var(--third-unit)*20)]
-												xl:leading-[1.3]
+												xl:mt-[calc(var(--third-unit)*8)]
+												xl:text-[length:calc(var(--third-unit)*19)]
+												xl:leading-[1.25]
 											"
 										>
 											{step.description}
@@ -277,7 +277,8 @@ export default function ThirdSection() {
 									text-[16px]
 									leading-[1.3]
 									xl:text-left
-									xl:text-[length:calc(var(--third-unit)*20)]
+									xl:text-[length:calc(var(--third-unit)*19)]
+									xl:leading-[1.25]
 								"
 							>
 								<strong className="font-bold">
@@ -287,7 +288,9 @@ export default function ThirdSection() {
 								do nosso time.
 							</p>
 
-							<DiagnosisButton />
+							<div className="flex w-full justify-center xl:!hidden">
+								<DiagnosisButton />
+							</div>
 						</div>
 					</div>
 				</div>

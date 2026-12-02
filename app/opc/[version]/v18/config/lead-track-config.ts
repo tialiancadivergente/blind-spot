@@ -1,8 +1,8 @@
 import { getTagIdByTemperature } from "./temperature-utils";
 
 export const LEAD_TRACK_CONFIG = {
-  launch: "opc",
-  season: "nov26",
+  launch: "VendaDiretaElton",
+  season: "dez26",
   tag_id: (temperature: string | null | undefined): string => {
     if (!temperature) {
       return "";
