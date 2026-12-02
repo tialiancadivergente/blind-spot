@@ -3,7 +3,7 @@
  * Mesmo link usado na página WordPress OPC | OD | V7 | HIP4.
  * Os parâmetros da URL atual (utm_*, src, sck etc.) são repassados para o checkout.
  */
-export const CHECKOUT_BASE_URL = "https://pay.hotmart.com/L108648501A";
+export const CHECKOUT_BASE_URL = "https://pay.hotmart.com/L108648501A?off=rbkia74p";
 
 export function buildCheckoutUrl(currentSearch: string): string {
 	const url = new URL(CHECKOUT_BASE_URL);
