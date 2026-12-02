@@ -9,6 +9,7 @@ import Formv14 from "@/app/opc/[version]/v14";
 import Formv15 from "@/app/opc/[version]/v15";
 import Formv16 from "@/app/opc/[version]/v16";
 import Formv17 from "@/app/opc/[version]/v17";
+import Formv18 from "@/app/opc/[version]/v18";
 import Formv4 from "@/app/opc/[version]/v4";
 import Formv5 from "@/app/opc/[version]/v5";
 import Formv6 from "@/app/opc/[version]/v6";
@@ -19,6 +20,14 @@ import { useParams } from "next/navigation";
 
 export default function Home() {
 	const { version } = useParams();
+
+		if (version === "v18") {
+		return (
+			<SplashScreenOdp>
+				<Formv18 />
+			</SplashScreenOdp>
+		);
+	}
 
 	// v15–v17 sem splash: as páginas de vendas não usam os assets que o splash pré-carrega
 	if (version === "v17") {
