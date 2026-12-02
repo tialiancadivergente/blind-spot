@@ -44,7 +44,7 @@ export default function OfferSection({ checkoutUrl }: { checkoutUrl: string }) {
 
 				<div className="mx-auto mt-[44px] flex max-w-[1000px] justify-center">
 					<CtaButton href={checkoutUrl} className="max-w-[560px]">
-						Quero meu ingresso com 90% de desconto
+						Quero meu ingresso com 95% de desconto
 					</CtaButton>
 				</div>
 			</Container>

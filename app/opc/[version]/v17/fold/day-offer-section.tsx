@@ -51,7 +51,7 @@ export default function DayOfferSection({ checkoutUrl }: { checkoutUrl: string }
 						<p
 							className={`${SERIF} mt-[26px] text-[20px] italic leading-[1.3] text-[#E5E1D1] md:text-[22px]`}
 						>
-							R$ 47 é menos do que custou a última emergência que você pagou por
+							R$ 19,90 é menos do que custou a última emergência que você pagou por
 							alguém.
 						</p>
 					</OfferCard>
@@ -71,7 +71,7 @@ export default function DayOfferSection({ checkoutUrl }: { checkoutUrl: string }
 
 				<div className="mx-auto mt-[44px] flex max-w-[1000px] justify-center">
 					<CtaButton href={checkoutUrl} className="max-w-[560px]">
-						Quero meu ingresso com 90% de desconto
+						Quero meu ingresso com 95% de desconto
 					</CtaButton>
 				</div>
 			</Container>
