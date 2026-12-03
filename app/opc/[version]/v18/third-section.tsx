@@ -156,6 +156,7 @@ export default function ThirdSection() {
 								before:w-px
 								before:bg-[#C9AB77]
 								xl:grid-cols-2
+								xl:items-start
 								xl:gap-x-[calc(var(--third-unit)*95)]
 								xl:gap-y-[calc(var(--third-unit)*22)]
 								xl:before:hidden
@@ -172,6 +173,8 @@ export default function ThirdSection() {
 										gap-3
 										xl:flex
 										xl:flex-col
+										xl:justify-start
+										xl:self-start
 										xl:gap-[calc(var(--third-unit)*7)]
 										${step.position}
 									`}
@@ -221,14 +224,20 @@ export default function ThirdSection() {
 										"
 									>
 										<h3
-											className="
+											className={`
 												m-0
 												text-[18px]
 												font-bold
 												uppercase
 												leading-[1.12]
 												xl:text-[length:calc(var(--third-unit)*24)]
-											"
+												${
+													step.number === "01" ||
+													step.number === "04"
+														? "xl:min-h-[calc(var(--third-unit)*54)]"
+														: ""
+												}
+											`}
 										>
 											{step.title}
 										</h3>
@@ -261,13 +270,7 @@ export default function ThirdSection() {
 								flex-col
 								items-center
 								gap-4
-								xl:absolute
-								xl:bottom-0
-								xl:right-0
-								xl:mt-0
-								xl:w-[calc(var(--third-unit)*415)]
-								xl:items-start
-								xl:gap-[calc(var(--third-unit)*18)]
+								xl:!hidden
 							"
 						>
 							<p
@@ -276,9 +279,6 @@ export default function ThirdSection() {
 									text-center
 									text-[16px]
 									leading-[1.3]
-									xl:text-left
-									xl:text-[length:calc(var(--third-unit)*19)]
-									xl:leading-[1.25]
 								"
 							>
 								<strong className="font-bold">

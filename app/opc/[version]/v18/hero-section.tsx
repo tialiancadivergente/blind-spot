@@ -157,13 +157,14 @@ export default function HeroSection({
 					<p
 						className="
 							mt-[calc(var(--hero-unit)*11)]
-							w-[calc(var(--hero-unit)*310)]
+							w-[calc(var(--hero-unit)*350)]
+							text-center
 							text-[length:calc(var(--hero-unit)*10.6)]
 							font-normal
 							leading-[135%]
 							tracking-normal
 							md:mt-[calc(var(--hero-unit)*33)]
-							md:w-[calc(var(--hero-unit)*500)]
+							md:w-[calc(var(--hero-unit)*530.43)]
 							md:text-[length:calc(var(--hero-unit)*17.57)]
 						"
 					>
