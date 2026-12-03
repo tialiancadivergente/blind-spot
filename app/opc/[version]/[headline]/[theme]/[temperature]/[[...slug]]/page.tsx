@@ -10,6 +10,7 @@ import Formv15 from "@/app/opc/[version]/v15";
 import Formv16 from "@/app/opc/[version]/v16";
 import Formv17 from "@/app/opc/[version]/v17";
 import Formv18 from "@/app/opc/[version]/v18";
+import Formv19 from "@/app/opc/[version]/v19";
 import Formv4 from "@/app/opc/[version]/v4";
 import Formv5 from "@/app/opc/[version]/v5";
 import Formv6 from "@/app/opc/[version]/v6";
@@ -20,6 +21,14 @@ import { useParams } from "next/navigation";
 
 export default function Home() {
 	const { version } = useParams();
+
+		if (version === "v19") {
+		return (
+			<SplashScreenOdp>
+				<Formv19 />
+			</SplashScreenOdp>
+		);
+	}
 
 		if (version === "v18") {
 		return (
