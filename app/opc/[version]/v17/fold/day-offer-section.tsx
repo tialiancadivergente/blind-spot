@@ -51,7 +51,7 @@ export default function DayOfferSection({ checkoutUrl }: { checkoutUrl: string }
 						<p
 							className={`${SERIF} mt-[26px] text-[20px] italic leading-[1.3] text-[#E5E1D1] md:text-[22px]`}
 						>
-							R$ 19,90 é menos do que custou a última emergência que você pagou por
+							R$ 27,00 é menos do que custou a última emergência que você pagou por
 							alguém.
 						</p>
 					</OfferCard>
